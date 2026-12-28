@@ -1,0 +1,10 @@
+{
+  "$schema": "https://openapi.vercel.sh/vercel.json",
+  "schedules": {
+    "tournament-import": {
+      "path": "/api/tournament/import",
+      "schedule": "0 0 * * 2",
+      "requestMethod": "GET"
+    }
+  }
+}
